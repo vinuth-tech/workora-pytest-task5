@@ -1,0 +1,6 @@
+# Folders and files that belong to your own computer. git leaves them out of the repository.
+# Anyone can make them again: make a virtual environment, then install requirements.txt.
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
